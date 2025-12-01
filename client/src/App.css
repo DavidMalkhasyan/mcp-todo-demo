@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f9f9f9;
+}
+
+.app-container {
+  max-width: 500px;
+  margin: auto;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.todo-form,
+.todo-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.todo-btn {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  background: white;
+}
+
+.todo-btn:hover {
+  border-color: #888;
+}
+
+.todo-text {
+  flex: 1;
+  line-height: 32px;
+}
